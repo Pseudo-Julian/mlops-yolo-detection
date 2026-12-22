@@ -1,0 +1,4 @@
+[core]
+    remote = localstorage
+['remote "localstorage"']
+    url = /home/vboxuser/dvc-storage/mlops-yolo-detection
